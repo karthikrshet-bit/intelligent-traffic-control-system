@@ -40,6 +40,6 @@ An interactive traffic signal controller built using React and Finite State Mach
 - Vite
 - SVG
 
-## Live Demo
+## Live Demo :
 
 [View Project](https://intelligent-traffic-control-system-five.vercel.app/))
